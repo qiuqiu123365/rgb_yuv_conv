@@ -27,3 +27,7 @@ void rgb2yuv_baseline(const ImageRGB &rgb, ImageYUV &yuv);
 void yuv2rgb_baseline(const ImageYUV &yuv, ImageRGB &rgb);
 
 #endif
+
+// 定点整数版本 BT.601，无浮点运算
+void rgb2yuv_fixed(const ImageRGB &rgb, ImageYUV &yuv);
+void yuv2rgb_fixed(const ImageYUV &yuv, ImageRGB &rgb);
